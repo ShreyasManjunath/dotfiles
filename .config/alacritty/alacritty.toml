@@ -1,12 +1,9 @@
-import = [
-    "~/.config/alacritty/themes/catppuccin-mocha.toml"
-]
 
 [env]
 TERM = "xterm-256color"
 
-[shell]
-program = "/bin/zsh"
+[terminal.shell]
+program = "/usr/bin/zsh"
 args = ["-c", "tmux new-session -A -s main"]
 [hints]
 alphabet = "ntesiroagmplfuwy"
@@ -39,5 +36,16 @@ decorations = "Buttonless"
 family = "MesloLGS NerdFont"
 style = "Regular"
 
+#family = "JetBrainsMono Nerd Font Mono"
+#style = "Regular"
+
+
 [cursor]
 style = {shape="Beam", blinking="Never"}
+
+[general]
+import = [
+    "~/.config/alacritty/themes/catppuccin-mocha.toml"
+]
+
+[terminal]

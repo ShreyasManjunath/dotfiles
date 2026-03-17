@@ -16,7 +16,7 @@ export ZSH="$HOME/.oh-my-zsh"
 # to know which specific one was loaded, run: echo $RANDOM_THEME
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 ZSH_THEME="robbyrussell"
-ZSH_THEME="powerlevel10k/powerlevel10k"
+#ZSH_THEME="powerlevel10k/powerlevel10k"
 
 # Set list of themes to pick from when loading at random
 # Setting this variable when ZSH_THEME=random will cause zsh to load
@@ -124,24 +124,16 @@ alias lsn='ls'
 
 alias v='nvim'
 #alias oldvi='vi'
-
-# mqttui
-alias mqtt-ui='mqttui'
-alias rqt-tf='rosrun rqt_tf_tree rqt_tf_tree'
-alias rqt-conf='rosrun rqt_reconfigure rqt_reconfigure'
-
 # source zshrc
 alias szsh='source ~/.zshrc'
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
-[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+# [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
 # local aliases
 
-alias snt='source ~/node/tooling/node_edge_provisioning/venv/bin/activate' 
-alias spc='source ~/node/tooling/pre-commit-env/bin/activate' 
 alias noetic-build='docker exec -it virtualized_workspace_noetic zsh'
 alias jazzy-build='docker exec -it jazzy_build zsh'
 
@@ -155,11 +147,10 @@ alias lg-bare='lazygit --git-dir=$HOME/dotfiles/ --work-tree=$HOME'
 # lazydocker
 alias lzd='lazydocker'
 
-# NODE Robotics VPN
-alias nvpn='openvpn ~/system-plugins/openvpn/smanjunath_new.ovpn'
 # Devcontainers
 if [[ -f ~/.devcontainer-completion.zsh ]]; then
   source ~/.devcontainer-completion.zsh > /dev/null 2>&1
 fi
 
-source ~/fzf-docker/docker-fzf
+# source ~/fzf-docker/docker-fzf
+pgrep ssh-agent || eval "$(ssh-agent -s)" >/dev/null
